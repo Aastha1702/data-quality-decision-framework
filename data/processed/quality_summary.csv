@@ -1,0 +1,7 @@
+Issue_Type,Detected_Count
+Missing Values,9741
+Duplicate Records,2983
+Schema Drift,2983
+Broken Relationships,500
+Volume Anomaly,19888
+Late Arriving Data,995

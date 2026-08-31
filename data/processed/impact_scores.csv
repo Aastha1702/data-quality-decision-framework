@@ -1,0 +1,7 @@
+Issue_Type,Detected_Count,Severity,Resolution_Effort,Frequency_Score,Impact_Score,Rank
+Volume Anomaly,19888,4,3,5.0,4.2,1
+Schema Drift,2983,5,5,0.75,3.3,2
+Missing Values,9741,4,2,2.45,2.98,3
+Broken Relationships,500,5,4,0.13,2.85,4
+Duplicate Records,2983,3,2,0.75,1.9,5
+Late Arriving Data,995,3,3,0.25,1.9,6
